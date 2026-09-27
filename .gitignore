@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Build output
+frontend/build/
+coverage/
+
+# User uploads (created at runtime)
+backend/uploads/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local-only files
+_backup*/
+_local/
+TEST-ACCOUNTS.txt

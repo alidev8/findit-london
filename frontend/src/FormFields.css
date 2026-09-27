@@ -1,0 +1,476 @@
+/*
+  FindIt FormFields styling
+  Underlined inputs matching the SignUp screenshot.
+*/
+
+.ffield {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 1.75rem;
+}
+
+.ffield__label {
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--forest-soft);
+  margin-bottom: 0.7rem;
+}
+.ffield__req {
+  color: var(--coral);
+  font-weight: 700;
+}
+
+/* Base input look (rounded card-like control) */
+.ffield__input {
+  width: 100%;
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  color: var(--forest);
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  padding: 0.9rem 1rem;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  border-radius: 16px;
+  -webkit-appearance: none;
+  appearance: none;
+  box-shadow: 0 8px 22px rgba(46, 94, 68, 0.06);
+}
+.ffield__input::placeholder {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--placeholder);
+  opacity: 1;
+}
+.ffield__input:focus {
+  outline: none;
+  border-color: var(--mint-deep);
+  box-shadow: 0 0 0 4px rgba(93, 201, 160, 0.14), 0 10px 24px rgba(46, 94, 68, 0.08);
+  transform: translateY(-1px);
+}
+
+.ffield__textarea {
+  min-height: 100px;
+  resize: vertical;
+  padding-top: 0.9rem;
+  line-height: 1.5;
+}
+
+/* Select (custom chevron) */
+.ffield__select-wrap {
+  position: relative;
+}
+.ffield__select-wrap.is-open {
+  z-index: 20;
+}
+.ffield__select-btn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  color: var(--forest);
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 8px 22px rgba(46, 94, 68, 0.06);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  cursor: pointer;
+}
+.ffield__select-btn:hover {
+  border-color: #b8cec1;
+}
+.ffield__select-wrap.is-open .ffield__select-btn,
+.ffield__select-btn:focus {
+  outline: none;
+  border-color: var(--mint-deep);
+  box-shadow: 0 0 0 4px rgba(93, 201, 160, 0.14), 0 10px 24px rgba(46, 94, 68, 0.08);
+  transform: translateY(-1px);
+}
+.ffield__select-value {
+  text-align: left;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ffield__select-value.is-placeholder {
+  color: var(--placeholder);
+  font-family: var(--font-display);
+  font-style: italic;
+}
+.ffield__select-arrow {
+  flex-shrink: 0;
+  color: var(--ink-soft);
+  pointer-events: none;
+  transition: transform 0.2s ease;
+}
+.ffield__select-wrap.is-open .ffield__select-arrow {
+  transform: rotate(180deg);
+}
+.ffield__select-menu {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: calc(100% + 0.55rem);
+  z-index: 30;
+  background: rgba(255, 255, 255, 0.98);
+  border: 1px solid var(--line-strong);
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(46, 94, 68, 0.16);
+  padding: 0.55rem;
+  backdrop-filter: blur(10px);
+  overflow: hidden;
+}
+.ffield__select-option {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.8rem 0.95rem;
+  border: 0;
+  border-radius: 14px;
+  background: transparent;
+  color: var(--forest);
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  text-align: left;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.15s ease, color 0.18s ease;
+}
+.ffield__select-option:hover {
+  background: rgba(45, 189, 137, 0.12);
+  transform: translateX(2px);
+}
+.ffield__select-option.is-active {
+  background: var(--mint);
+  color: var(--ink);
+}
+.ffield__select-option.is-placeholder {
+  color: var(--placeholder);
+  font-family: var(--font-display);
+  font-style: italic;
+}
+.ffield__select option {
+  color: var(--forest);
+  background: var(--form-cream);
+}
+
+.ffield__input--date {
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  padding: 0.85rem 1rem;
+  box-shadow: 0 8px 22px rgba(46, 94, 68, 0.06);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+}
+.ffield__input--date:focus {
+  border-bottom-color: var(--line-strong);
+  border-color: var(--mint-deep);
+  box-shadow: 0 0 0 4px rgba(93, 201, 160, 0.14), 0 10px 24px rgba(46, 94, 68, 0.08);
+  transform: translateY(-1px);
+}
+.ffield__input--date::-webkit-calendar-picker-indicator {
+  cursor: pointer;
+  opacity: 0.7;
+}
+.ffield__input--date::-webkit-datetime-edit {
+  color: var(--forest);
+}
+.ffield__input--date::-webkit-datetime-edit-fields-wrapper {
+  padding: 0;
+}
+.ffield__input--date::-webkit-datetime-edit-text,
+.ffield__input--date::-webkit-datetime-edit-month-field,
+.ffield__input--date::-webkit-datetime-edit-day-field,
+.ffield__input--date::-webkit-datetime-edit-year-field {
+  color: var(--forest);
+}
+
+/* Tag input */
+.ffield__taginput {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  padding: 0.8rem 1rem;
+  min-height: 56px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  box-shadow: 0 8px 22px rgba(46, 94, 68, 0.06);
+}
+.ffield__taginput:focus-within {
+  border-color: var(--mint-deep);
+  box-shadow: 0 0 0 4px rgba(93, 201, 160, 0.14), 0 10px 24px rgba(46, 94, 68, 0.08);
+  transform: translateY(-1px);
+}
+.ffield__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: rgba(45, 189, 137, 0.12);
+  color: var(--forest);
+  padding: 0.35rem 0.4rem 0.35rem 0.85rem;
+  border-radius: var(--r-pill);
+  font-size: 0.88rem;
+  font-weight: 500;
+  line-height: 1;
+}
+.ffield__tag button {
+  background: rgba(31, 78, 58, 0.12);
+  color: var(--forest);
+  border: 0;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  font-size: 16px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s ease;
+}
+.ffield__tag button:hover { background: var(--coral); color: var(--white); }
+
+.ffield__taginput-input {
+  flex: 1;
+  min-width: 120px;
+  border: 0;
+  background: transparent;
+  font-family: var(--font-ui);
+  font-size: 0.76rem;
+  color: var(--forest);
+  padding: 0.3rem 0;
+  outline: none;
+}
+.ffield__taginput-input::placeholder {
+  font-family: var(--font-display);
+  font-style: italic;
+  color: var(--placeholder);
+}
+
+.ffield__suggestions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: 0.6rem;
+}
+.ffield__suggestion {
+  font-family: var(--font-ui);
+  font-size: 0.78rem;
+  font-weight: 500;
+  background: transparent;
+  color: var(--forest-soft);
+  border: 1px dashed rgba(45, 95, 79, 0.3);
+  border-radius: var(--r-pill);
+  padding: 0.3rem 0.75rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+.ffield__suggestion:hover {
+  background: rgba(45, 189, 137, 0.12);
+  border-color: var(--mint-vibrant);
+  color: var(--forest);
+}
+
+/* Star rating */
+.ffield__stars {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.25rem 0;
+}
+.ffield__star {
+  background: transparent;
+  border: 0;
+  padding: 0.25rem;
+  cursor: pointer;
+  color: var(--underline);
+  transition: color 0.2s ease, transform 0.15s ease;
+}
+.ffield__star.is-filled { color: var(--coral); }
+.ffield__star:hover { transform: scale(1.08); }
+.ffield__stars-label {
+  margin-left: 0.75rem;
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: var(--forest-soft);
+}
+
+/* File upload */
+.ffield__upload {
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 8px 22px rgba(46, 94, 68, 0.06);
+}
+.ffield__upload-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-ui);
+  font-weight: 600;
+  font-size: 0.92rem;
+  letter-spacing: 0.04em;
+  color: var(--forest);
+  background: var(--white);
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  padding: 0.85rem 1.25rem;
+  cursor: pointer;
+  transition: background 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease, transform 0.15s ease;
+  box-shadow: 0 8px 22px rgba(46, 94, 68, 0.06);
+}
+.ffield__upload-btn:hover {
+  background: #fff;
+  border-color: var(--mint-deep);
+  box-shadow: 0 0 0 4px rgba(93, 201, 160, 0.12), 0 10px 24px rgba(46, 94, 68, 0.08);
+  transform: translateY(-1px);
+}
+.ffield__upload-list {
+  list-style: none;
+  margin: 0.85rem 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+.ffield__upload-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: var(--r-sm);
+  padding: 0.5rem 0.85rem;
+  font-size: 0.88rem;
+  color: var(--forest);
+}
+.ffield__upload-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ffield__upload-item button {
+  background: rgba(31, 78, 58, 0.08);
+  color: var(--forest);
+  border: 0;
+  border-radius: 50%;
+  width: 22px;
+  height: 22px;
+  font-size: 16px;
+  cursor: pointer;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.ffield__upload-item button:hover { background: var(--coral); color: var(--white); }
+
+/* Checkbox */
+.ffield__check {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  cursor: pointer;
+  margin: 0.5rem 0 1.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.92rem;
+  color: var(--forest);
+  line-height: 1.45;
+}
+.ffield__check input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.ffield__check-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  border: 1.5px solid var(--underline);
+  background: var(--white);
+  color: transparent;
+  flex-shrink: 0;
+  margin-top: 1px;
+  transition: all 0.2s ease;
+}
+.ffield__check input:checked ~ .ffield__check-box {
+  background: var(--coral);
+  border-color: var(--coral);
+  color: var(--white);
+}
+.ffield__check input:focus-visible ~ .ffield__check-box {
+  outline: 2px solid var(--coral);
+  outline-offset: 2px;
+}
+.ffield__check-text strong, .ffield__check-text a {
+  color: var(--coral-deep);
+  font-weight: 700;
+}
+
+/* Submit */
+.ffield__submit {
+  width: 100%;
+  padding: 1.15rem 2rem;
+  font-family: var(--font-ui);
+  font-weight: 700;
+  font-size: 0.95rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--white);
+  background: #d14343; /* red submit button */
+  border: 0;
+  border-radius: var(--r-pill);
+  cursor: pointer;
+  box-shadow: 0 10px 26px rgba(209, 67, 67, 0.18);
+  transition: background 0.18s ease, transform 0.14s ease, box-shadow 0.18s ease;
+  margin-top: 0.75rem;
+}
+.ffield__submit:hover:not(:disabled) {
+  background: #b83333; /* darker on hover */
+  transform: translateY(-2px);
+  box-shadow: 0 18px 38px rgba(184, 51, 51, 0.36);
+}
+.ffield__submit:disabled { opacity: 0.6; cursor: wait; }
+
+/* Success banner */
+.ffield__success {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+  padding: 0.95rem 1.25rem;
+  background: rgba(45, 189, 137, 0.12);
+  border: 1px solid var(--mint-vibrant);
+  border-radius: var(--r-md);
+  color: var(--mint-vibrant-2);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+/* Field row (date+time, etc.) */
+.ffield__row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+@media (max-width: 540px) {
+  .ffield__row { grid-template-columns: 1fr; gap: 0; }
+}
