@@ -4,9 +4,9 @@
 
 A lost-and-found web app for London. People report what they lost or found, the API suggests likely matches, and a moderator puts the owner and the finder in touch to arrange a safe handover.
 
-[![Watch the 2-minute demo](docs/screenshots/home.png)](docs/demo.mp4)
+[![Watch the 90-second demo](docs/screenshots/home.png)](docs/demo.mp4)
 
-**[▶ Watch the 2-minute demo](docs/demo.mp4)**: report a found item, moderator accepts the match, owner gets the finder's contact details and confirms the handover.
+**[▶ Watch the 90-second demo](docs/demo.mp4)**: a lost and a found report are matched at 100%, the moderator accepts, the owner gets the finder's contact details, confirms the handover, and the item is marked returned. Narrated.
 
 **Stack:** React 19 · Node.js · Express 5 · Microsoft SQL Server · JWT authentication
 
