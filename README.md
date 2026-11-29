@@ -1,8 +1,12 @@
 # FindIt London
 
+[![CI](https://github.com/alidev8/findit-london/actions/workflows/ci.yml/badge.svg)](https://github.com/alidev8/findit-london/actions/workflows/ci.yml) ![License](https://img.shields.io/badge/licence-MIT-blue)
+
 A lost-and-found web app for London. People report what they lost or found, the API suggests likely matches, and a moderator puts the owner and the finder in touch to arrange a safe handover.
 
-![FindIt London home page](docs/screenshots/home.png)
+[![Watch the 2-minute demo](docs/screenshots/home.png)](docs/demo.mp4)
+
+**[▶ Watch the 2-minute demo](docs/demo.mp4)**: report a found item, moderator accepts the match, owner gets the finder's contact details and confirms the handover.
 
 **Stack:** React 19 · Node.js · Express 5 · Microsoft SQL Server · JWT authentication
 
